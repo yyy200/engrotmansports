@@ -12,11 +12,12 @@
 }
 
 :root {
-  --navy: #0a1a3a;
-  --navy-deep: #050f26;
-  --navy-mid: #00204e;
+  --navy: #08103d;
+  --navy-deep: #020626;
+  --navy-mid: #0b1650;
   --red: #c0143c;
   --red-hot: #e01a49;
+  --gold: #fdc24c;
   --white: #ffffff;
   --ice: #eef3fa;
   --muted: #aab6cc;
@@ -57,7 +58,7 @@ a { color: inherit; }
 }
 .btn:hover { transform: translateY(-2px); }
 .btn:focus-visible, .follow-card:focus-visible, .nav a:focus-visible {
-  outline: 3px solid var(--white);
+  outline: 3px solid var(--gold);
   outline-offset: 3px;
 }
 .btn-red { background: var(--red); }
@@ -76,7 +77,7 @@ a { color: inherit; }
   align-items: center;
   justify-content: space-between;
   padding: 0.8rem clamp(1rem, 4vw, 2.5rem);
-  background: rgba(5, 15, 38, 0.86);
+  background: rgba(2, 6, 38, 0.88);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
@@ -88,9 +89,10 @@ a { color: inherit; }
   font-family: var(--display);
   font-size: 1.05rem;
   text-transform: uppercase;
-  transform: skewX(-8deg);
 }
-.nav-brand em { font-style: normal; color: var(--red-hot); }
+.nav-brand img { width: 52px; height: auto; }
+.nav-brand span { transform: skewX(-8deg); }
+.nav-brand em { font-style: normal; color: var(--gold); }
 .nav-links { display: flex; align-items: center; gap: 1rem; }
 .nav-links svg { width: 22px; height: 22px; fill: currentColor; display: block; }
 .nav-links > a:not(.btn) { opacity: 0.85; }
@@ -105,7 +107,7 @@ a { color: inherit; }
   place-items: center;
   padding: 4rem 1.25rem 5rem;
   background:
-    radial-gradient(ellipse at 50% 35%, #163266 0%, var(--navy) 45%, var(--navy-deep) 100%);
+    radial-gradient(ellipse at 50% 38%, #18236b 0%, var(--navy) 48%, var(--navy-deep) 100%);
   text-align: center;
 }
 .ice { position: absolute; inset: 0; pointer-events: none; }
@@ -124,11 +126,14 @@ a { color: inherit; }
   border-radius: 50%;
 }
 .hero-inner { position: relative; max-width: 980px; }
-.hero-leaf {
-  width: clamp(110px, 16vw, 170px);
+.hero-logo {
+  margin: 0 auto;
+  width: min(92vw, 620px);
+}
+.hero-logo img {
+  width: 100%;
   height: auto;
-  margin: 0 auto 1.4rem;
-  filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.45));
+  filter: drop-shadow(0 18px 40px rgba(0, 0, 0, 0.55));
 }
 .kicker {
   margin: 0 0 0.8rem;
@@ -136,25 +141,8 @@ a { color: inherit; }
   font-weight: 700;
   letter-spacing: 0.32em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: var(--gold);
 }
-.wordmark {
-  margin: 0;
-  font-family: var(--display);
-  font-weight: 400;
-  font-size: clamp(3rem, 11vw, 8.5rem);
-  line-height: 0.95;
-  text-transform: uppercase;
-  letter-spacing: 0.01em;
-  transform: skewX(-9deg);
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: baseline;
-  gap: 0 0.28em;
-  text-shadow: 0 6px 0 rgba(0, 0, 0, 0.25);
-}
-.wordmark .vs { color: var(--red-hot); font-size: 0.62em; }
 .rule {
   display: flex;
   align-items: center;
@@ -253,7 +241,7 @@ section { padding: clamp(4rem, 9vw, 7rem) clamp(1.25rem, 5vw, 3rem); }
   text-align: center;
 }
 .cause-inner { max-width: 760px; margin: 0 auto; }
-.cause .kicker { color: rgba(255, 255, 255, 0.78); }
+.cause .kicker { color: var(--gold); }
 .cause .section-title { margin-bottom: 1.3rem; }
 .cause p:not(.kicker) { font-size: 1.15rem; margin: 0 auto 2.2rem; max-width: 600px; }
 .cause .btn-red { background: var(--white); color: var(--red); }
@@ -284,7 +272,7 @@ section { padding: clamp(4rem, 9vw, 7rem) clamp(1.25rem, 5vw, 3rem); }
 .follow-card:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.35); transform: translateY(-2px); }
 .follow-card img { width: 60px; height: 60px; border-radius: 50%; flex: none; }
 .follow-meta { display: flex; flex-direction: column; min-width: 0; flex: 1; }
-.follow-net { font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.8rem; color: var(--red-hot); }
+.follow-net { font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.8rem; color: var(--gold); }
 .follow-handle { font-weight: 600; font-size: 1.1rem; overflow-wrap: anywhere; }
 .arrow { font-size: 1.5rem; opacity: 0.7; }
 
